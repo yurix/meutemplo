@@ -1,0 +1,1065 @@
+{
+  "titulo": "TERAPIA OCUPACIONAL — CHECKLIST – ATIVIDADE DE VIDA DIÁRIA",
+  "identificacao": {
+    "nome_crianca": null,
+    "data_nascimento": null,
+    "data_avaliacao": null
+  },
+  "instrucoes": [
+    "Deve ser levado em conta o desempenho;",
+    "Caso responda “NÃO”, justifique a dificuldade do paciente;",
+    "Caso responda “PARCIALMENTE”, explique como o paciente desempenha e com o auxílio (adaptação ou estratégia utilizada);",
+    "Só responda “SIM” no item que o paciente realizar com total independência (sem auxílio físico ou verbal)."
+  ],
+  "opcoes_resposta": {
+    "S": "SIM",
+    "N": "NÃO",
+    "P": "PARCIALMENTE"
+  },
+  "atividades": [
+    {
+      "nome": "Despir",
+      "etapas": [
+        {
+          "id": 1,
+          "categoria": "Blusa",
+          "descricao": "Levanta a camisa",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 2,
+          "categoria": "Blusa",
+          "descricao": "Retira o primeiro braço",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 3,
+          "categoria": "Blusa",
+          "descricao": "Retira o segundo braço",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 4,
+          "categoria": "Blusa",
+          "descricao": "Retira a cabeça",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 5,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Desce a parte de baixo até o joelho",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 6,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Retira toda a parte de baixo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 7,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Desce a cueca/calcinha até o joelho",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 8,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Retira toda a cueca/calcinha",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 9,
+          "categoria": "Casaco",
+          "descricao": "Retira o primeiro braço no casaco",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 10,
+          "categoria": "Casaco",
+          "descricao": "Retira o segundo braço no casaco",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 11,
+          "categoria": "Calçados",
+          "descricao": "Retira o sapato com as mãos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 12,
+          "categoria": "Calçados",
+          "descricao": "Retira o sapato usando os pés",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 13,
+          "categoria": "Calçados",
+          "descricao": "Retira as meias",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 14,
+          "categoria": "Calçados",
+          "descricao": "Retira a sandália com velcro",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 15,
+          "categoria": "Calçados",
+          "descricao": "Retira a sandália com fecho",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 16,
+          "categoria": "Outros",
+          "descricao": "Abre / fecha botões",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 17,
+          "categoria": "Outros",
+          "descricao": "Abre / fecha zíper",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 18,
+          "categoria": "Outros",
+          "descricao": "Faz / Desfaz nós/laços",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Vestir",
+      "etapas": [
+        {
+          "id": 19,
+          "categoria": "Blusa",
+          "descricao": "Pega a camisa",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 20,
+          "categoria": "Blusa",
+          "descricao": "Coloca a gola na cabeça",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 21,
+          "categoria": "Blusa",
+          "descricao": "Desce a gola até o pescoço",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 22,
+          "categoria": "Blusa",
+          "descricao": "Coloca o primeiro braço",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 23,
+          "categoria": "Blusa",
+          "descricao": "Coloca o segundo braço",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 24,
+          "categoria": "Blusa",
+          "descricao": "Ajusta a camisa ao corpo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 25,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Pega o short/calça/saia/cueca/calcinha",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 26,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Coloca o primeiro pé",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 27,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Coloca o segundo pé",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 28,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Sobre até o joelho",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 29,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Sobre até a cintura",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 30,
+          "categoria": "Short/calça/cueca/calcinha",
+          "descricao": "Ajusta se tiver enrolado",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 31,
+          "categoria": "Casaco",
+          "descricao": "Pega o casaco",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 32,
+          "categoria": "Casaco",
+          "descricao": "Coloca o primeiro braço no casaco",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 33,
+          "categoria": "Casaco",
+          "descricao": "Coloca o segundo braço no casaco",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 34,
+          "categoria": "Calçados",
+          "descricao": "Coloca as meias",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 35,
+          "categoria": "Calçados",
+          "descricao": "Coloca o sapato",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 36,
+          "categoria": "Calçados",
+          "descricao": "Coloca a sandália",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 37,
+          "categoria": "Calçados",
+          "descricao": "Coloca o chinelo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 38,
+          "categoria": "Outros",
+          "descricao": "Fecha botões",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 39,
+          "categoria": "Outros",
+          "descricao": "Fecha zíper",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 40,
+          "categoria": "Outros",
+          "descricao": "Faz laços/nó",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Se alimentar",
+      "etapas": [
+        {
+          "id": 41,
+          "categoria": null,
+          "descricao": "Leva o talher ao prato",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 42,
+          "categoria": null,
+          "descricao": "Enche o talher de comida",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 43,
+          "categoria": null,
+          "descricao": "Leva a comida a boca",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 44,
+          "categoria": null,
+          "descricao": "Segura o talher com punho fechado",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 45,
+          "categoria": null,
+          "descricao": "Segura o talher com os dedos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 46,
+          "categoria": null,
+          "descricao": "Junta as comidas espalhadas com o talher",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 47,
+          "categoria": null,
+          "descricao": "Consegue manusear líquido",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 48,
+          "categoria": null,
+          "descricao": "Consegue manusear pastoso",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 49,
+          "categoria": null,
+          "descricao": "Consegue manusear secos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 50,
+          "categoria": null,
+          "descricao": "Consegue enrolar o macarrão",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 51,
+          "categoria": null,
+          "descricao": "Consegue cortar a carne",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 52,
+          "categoria": null,
+          "descricao": "Consegue espetar comidas",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 53,
+          "categoria": null,
+          "descricao": "Leva o prato para a pia",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 54,
+          "categoria": null,
+          "descricao": "Usa colher",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 55,
+          "categoria": null,
+          "descricao": "Usa garfo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 56,
+          "categoria": null,
+          "descricao": "Usa Faca",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 57,
+          "categoria": null,
+          "descricao": "Consegue fazer o próprio prato",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 58,
+          "categoria": null,
+          "descricao": "Segura o copo com duas mãos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 59,
+          "categoria": null,
+          "descricao": "Segura o copo com uma mão",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 60,
+          "categoria": null,
+          "descricao": "Bebe sem derrubar o líquido",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 61,
+          "categoria": null,
+          "descricao": "Devolve o copo sem derrubar",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Escovar os dentes",
+      "etapas": [
+        {
+          "id": 62,
+          "categoria": null,
+          "descricao": "Pega a escova",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 63,
+          "categoria": null,
+          "descricao": "Pega o creme dental",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 64,
+          "categoria": null,
+          "descricao": "Abre o creme dental",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 65,
+          "categoria": null,
+          "descricao": "Deposita o creme na escova",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 66,
+          "categoria": null,
+          "descricao": "Fecha o creme dental",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 67,
+          "categoria": null,
+          "descricao": "Abre a torneira",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 68,
+          "categoria": null,
+          "descricao": "Escova parte de baixo lado esquerdo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 69,
+          "categoria": null,
+          "descricao": "Escova parte de baixo lado direito",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 70,
+          "categoria": null,
+          "descricao": "Escova parte de cima lado esquerdo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 71,
+          "categoria": null,
+          "descricao": "Escova parte de cima lado direito",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 72,
+          "categoria": null,
+          "descricao": "Escova a língua",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 73,
+          "categoria": null,
+          "descricao": "Cospe a pasta",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 74,
+          "categoria": null,
+          "descricao": "Leva água até a boca com auxílio da mão",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 75,
+          "categoria": null,
+          "descricao": "Leva água até a boca com auxílio de um copo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 76,
+          "categoria": null,
+          "descricao": "Guarda o creme dental",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 77,
+          "categoria": null,
+          "descricao": "Guarda a escova",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 78,
+          "categoria": null,
+          "descricao": "Fecha a torneira",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 79,
+          "categoria": null,
+          "descricao": "Seca o rosto/as mãos",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Tomar banho",
+      "etapas": [
+        {
+          "id": 80,
+          "categoria": null,
+          "descricao": "Abre o chuveiro",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 81,
+          "categoria": null,
+          "descricao": "Molha o corpo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 82,
+          "categoria": null,
+          "descricao": "Molha a cabeça",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 83,
+          "categoria": null,
+          "descricao": "Pega o shampoo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 84,
+          "categoria": null,
+          "descricao": "Abre o shampoo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 85,
+          "categoria": null,
+          "descricao": "Coloca o shampoo na mão",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 86,
+          "categoria": null,
+          "descricao": "Passa o shampoo na cabeça",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 87,
+          "categoria": null,
+          "descricao": "Tira o shampoo do cabelo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 88,
+          "categoria": null,
+          "descricao": "Pega o sabonete (ou esponja)",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 89,
+          "categoria": null,
+          "descricao": "Passa o sabonete nos braços",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 90,
+          "categoria": null,
+          "descricao": "Passa o sabonete na barriga",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 91,
+          "categoria": null,
+          "descricao": "Passa o sabonete na perna",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 92,
+          "categoria": null,
+          "descricao": "Passa o sabonete na região íntima (frente)",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 93,
+          "categoria": null,
+          "descricao": "Passa o sabonete na região íntima (atrás)",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 94,
+          "categoria": null,
+          "descricao": "Passa o sabonete no pé",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 95,
+          "categoria": null,
+          "descricao": "Passa o sabonete no pescoço",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 96,
+          "categoria": null,
+          "descricao": "Passa o sabonete no tórax",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 97,
+          "categoria": null,
+          "descricao": "Passa o sabonete nas axilas",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 98,
+          "categoria": null,
+          "descricao": "Lava o rosto",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 99,
+          "categoria": null,
+          "descricao": "Fecha o chuveiro",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 100,
+          "categoria": null,
+          "descricao": "Pega a toalha",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 101,
+          "categoria": null,
+          "descricao": "Se enxuga",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 102,
+          "categoria": null,
+          "descricao": "Se enrola na toalha",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Usar o vaso",
+      "etapas": [
+        {
+          "id": 103,
+          "categoria": null,
+          "descricao": "Ascende a luz",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 104,
+          "categoria": null,
+          "descricao": "Levanta a tampa do vaso",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 105,
+          "categoria": null,
+          "descricao": "Tira a roupa",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 106,
+          "categoria": null,
+          "descricao": "Fica em pé em frente ao vaso sanitário",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 107,
+          "categoria": null,
+          "descricao": "Senta no vaso sanitário",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 108,
+          "categoria": null,
+          "descricao": "Precisa de redutor de assento",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 109,
+          "categoria": null,
+          "descricao": "Se limpa sozinho",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 110,
+          "categoria": null,
+          "descricao": "Espera ou pede para o adulto limpar",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 111,
+          "categoria": null,
+          "descricao": "Coloca a roupa",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 112,
+          "categoria": null,
+          "descricao": "Dá descarga",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 113,
+          "categoria": null,
+          "descricao": "Fecha a tampa",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 114,
+          "categoria": null,
+          "descricao": "Lava as mãos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 115,
+          "categoria": null,
+          "descricao": "Apaga a luz",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Cortar unhas",
+      "etapas": [
+        {
+          "id": 116,
+          "categoria": null,
+          "descricao": "Aceita cortar as unhas (tesoura/cortador de unha)",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 117,
+          "categoria": null,
+          "descricao": "Permite lixar as unhas",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 118,
+          "categoria": null,
+          "descricao": "Corta unha sozinho",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 119,
+          "categoria": null,
+          "descricao": "Pinta unha",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Pentear cabelo",
+      "etapas": [
+        {
+          "id": 120,
+          "categoria": null,
+          "descricao": "Aceita o toque de outra pessoa nos cabelos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 121,
+          "categoria": null,
+          "descricao": "Coloca o gel/creme de pentear nas mãos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 122,
+          "categoria": null,
+          "descricao": "Passa o gel/creme de pentear nos cabelos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 123,
+          "categoria": null,
+          "descricao": "Penteia o cabelo com pente/escova",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 124,
+          "categoria": null,
+          "descricao": "Arruma/modela o cabelo com as mãos",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 125,
+          "categoria": null,
+          "descricao": "Aceita prender o cabelo",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 126,
+          "categoria": null,
+          "descricao": "Prende o cabelo sozinho",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Cortar cabelo",
+      "etapas": [
+        {
+          "id": 127,
+          "categoria": null,
+          "descricao": "Aceita cortar os cabelos com tesoura/máquina",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 128,
+          "categoria": null,
+          "descricao": "Senta na cadeira",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 129,
+          "categoria": null,
+          "descricao": "Usa a capa protetora",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 130,
+          "categoria": null,
+          "descricao": "Aceita lavar o cabelo no salão",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 131,
+          "categoria": null,
+          "descricao": "Permite usar o borrifador de água",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 132,
+          "categoria": null,
+          "descricao": "Permite limpar com pincel",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    },
+    {
+      "nome": "Sono",
+      "etapas": [
+        {
+          "id": 133,
+          "categoria": null,
+          "descricao": "Dorme bem",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 134,
+          "categoria": null,
+          "descricao": "Dorme espontaneamente",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 135,
+          "categoria": null,
+          "descricao": "Dorme em seu próprio quarto/cama",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 136,
+          "categoria": null,
+          "descricao": "Dorme no escuro",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 137,
+          "categoria": null,
+          "descricao": "Acorda durante a noite",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 138,
+          "categoria": null,
+          "descricao": "Se mexe muito",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 139,
+          "categoria": null,
+          "descricao": "Fala dormindo/range os dentes/chora",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 140,
+          "categoria": null,
+          "descricao": "Faz xixi na cama/fralda",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 141,
+          "categoria": null,
+          "descricao": "Come de madrugada",
+          "resposta": null,
+          "observacoes": null
+        },
+        {
+          "id": 142,
+          "categoria": null,
+          "descricao": "Acorda cansado",
+          "resposta": null,
+          "observacoes": null
+        }
+      ]
+    }
+  ]
+}

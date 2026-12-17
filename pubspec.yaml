@@ -1,0 +1,25 @@
+name: meu_templo
+description: Acompanhamento local de atividades de vida diária.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  path_provider: ^2.1.6
+  image_picker: ^1.2.3
+  speech_to_text: ^7.5.0
+  pdf: ^3.11.0
+  share_plus: ^12.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/checklist_avd.json
+    - assets/meu_templo.png
